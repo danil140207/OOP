@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"gradebook","l":"EducationForm"},{"p":"gradebook","l":"Grade"},{"p":"gradebook","l":"GradeBook"},{"p":"gradebook","l":"Record"},{"p":"gradebook","l":"SubjectType"}];updateSearchResults();
