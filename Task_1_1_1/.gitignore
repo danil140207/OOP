@@ -1,0 +1,8 @@
+.idea/
+*.iml
+.gradle/
+build/
+out/
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+docs/
