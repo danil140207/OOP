@@ -9,6 +9,8 @@ public class Image extends Element {
     private final String url;
 
     /**
+     * Создаёт изображение.
+     *
      * @param alt альтернативный текст
      * @param url адрес
      */

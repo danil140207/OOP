@@ -8,6 +8,8 @@ public class Text extends Element {
     private final String content;
 
     /**
+     * Создаёт простой текст.
+     *
      * @param content текст
      */
     public Text(String content) {
@@ -19,11 +21,15 @@ public class Text extends Element {
         return content;
     }
 
-    /** Жирный текст. */
+    /**
+     * Жирный текст.
+     */
     public static class Bold extends Element {
         private final String content;
 
         /**
+         * Создаёт жирный текст.
+         *
          * @param content текст
          */
         public Bold(String content) {
@@ -36,11 +42,15 @@ public class Text extends Element {
         }
     }
 
-    /** Курсив. */
+    /**
+     * Курсив.
+     */
     public static class Italic extends Element {
         private final String content;
 
         /**
+         * Создаёт курсив.
+         *
          * @param content текст
          */
         public Italic(String content) {
@@ -53,11 +63,15 @@ public class Text extends Element {
         }
     }
 
-    /** Зачёркнутый. */
+    /**
+     * Зачёркнутый текст.
+     */
     public static class Strikethrough extends Element {
         private final String content;
 
         /**
+         * Создаёт зачёркнутый текст.
+         *
          * @param content текст
          */
         public Strikethrough(String content) {
@@ -70,11 +84,15 @@ public class Text extends Element {
         }
     }
 
-    /** Однострочный код. */
+    /**
+     * Однострочный код.
+     */
     public static class Code extends Element {
         private final String content;
 
         /**
+         * Создаёт однострочный код.
+         *
          * @param content код
          */
         public Code(String content) {

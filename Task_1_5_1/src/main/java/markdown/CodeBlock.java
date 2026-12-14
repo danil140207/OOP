@@ -9,6 +9,8 @@ public class CodeBlock extends Element {
     private final String code;
 
     /**
+     * Создаёт блок кода.
+     *
      * @param language язык (может быть пустым)
      * @param code     код
      */

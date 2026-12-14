@@ -9,6 +9,8 @@ public class Heading extends Element {
     private final String content;
 
     /**
+     * Создаёт заголовок.
+     *
      * @param level   уровень 1–6
      * @param content текст
      */

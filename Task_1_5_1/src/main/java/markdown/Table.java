@@ -31,7 +31,7 @@ public class Table extends Element {
             return "";
         }
         int cols = rows.get(0).length;
-        int rowCount = rows.size();
+        final int rowCount = rows.size();
 
         StringBuilder sb = new StringBuilder();
 

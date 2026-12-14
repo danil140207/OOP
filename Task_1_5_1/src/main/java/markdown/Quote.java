@@ -8,6 +8,8 @@ public class Quote extends Element {
     private final String content;
 
     /**
+     * Создаёт цитату.
+     *
      * @param content текст цитаты
      */
     public Quote(String content) {

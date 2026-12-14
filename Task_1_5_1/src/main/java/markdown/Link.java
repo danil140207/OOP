@@ -9,6 +9,8 @@ public class Link extends Element {
     private final String url;
 
     /**
+     * Создаёт ссылку.
+     *
      * @param text текст ссылки
      * @param url  адрес
      */
